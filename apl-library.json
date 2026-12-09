@@ -1,20 +1,20 @@
 {
-  "name": "revhold_python",
-  "package": "revhold-python",
-  "version": "1.0.0",
-  "title": "مكتبة revhold_python — مكتبة revhold للغة APL للغة APL",
-  "description": "مكتبة revhold للغة APL. كلمات عربية للغة APL تلف حزمة revhold.",
-  "entry": "revhold_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "revhold-python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "revhold_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-revhold_python"
+ "name": "revhold_python",
+ "package": "revhold-python",
+ "version": "1.0.0",
+ "title": "مكتبة revhold_python للغة APL",
+ "description": "مكتبة revhold للغة APL. كلمات عربية للغة APL تلف حزمة revhold.",
+ "entry": "revhold_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "revhold-python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "revhold_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-revhold_python"
 }
